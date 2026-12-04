@@ -10,48 +10,79 @@
   h2 { font-size: 1.2rem; margin-top: 28px; }
   .tarih { color: #7a6a58; margin-top: 0; }
   hr { border: none; border-top: 1px solid #e3d6c3; margin: 40px 0; }
+  ul { padding-left: 20px; }
 </style>
 </head>
 <body>
 <h1>New Battle – Gizlilik Politikası</h1>
-<p class="tarih">Yürürlük tarihi: 22 Ekim 2026</p>
+<p class="tarih">Yürürlük tarihi: 5 Aralık 2026</p>
 
-<p>Bu politika, <strong>New Battle</strong> mobil oyununun (geliştirici: emirkls, paket adı <code>com.emirkls.newbattle</code>) hangi bilgileri nasıl kullandığını açıklar. Oyunu oynayarak bu politikayı kabul etmiş olursunuz.</p>
+<p>Bu politika, <strong>New Battle</strong> mobil oyununun (geliştirici: emirkls, paket adı <code>com.emirkls.newbattle</code>) hangi bilgileri topladığını, neden topladığını ve nasıl silebileceğinizi açıklar.</p>
 
-<h2>1. Hesap ve kişisel bilgiler</h2>
-<p>Oyun hesap açmanızı istemez. Ad, e-posta, telefon numarası, konum, rehber, fotoğraf gibi kişisel bilgileri <strong>toplamaz</strong>.</p>
+<h2>1. Hesap</h2>
+<p>Oyuna iki yolla girebilirsiniz:</p>
+<ul>
+  <li><strong>Misafir olarak:</strong> Sizin için kimliksiz (anonim) bir hesap açılır. Ad veya e-posta istenmez.</li>
+  <li><strong>Kullanıcı adı ve şifreyle:</strong> Seçtiğiniz kullanıcı adı ve şifre hesabınızı korur. Şifreniz bize açık olarak gelmez; Google Firebase Authentication tarafından güvenli olarak saklanır.</li>
+  <li><strong>Google Play Games ile (isteğe bağlı):</strong> Hesabınızı Google Play Games'e bağlarsanız Play Games oyuncu kimliğiniz hesabınıza eklenir.</li>
+</ul>
+<p>Hesap bilgileri <strong>Google Firebase</strong> (Google LLC) sunucularında saklanır.</p>
 
-<h2>2. Cihazınızda saklanan bilgiler</h2>
-<p>Oyuncu adınız (oyunda kendiniz yazdığınız takma ad), seviyeniz, oyun içi paranız, seçtiğiniz karakter ve ayarlarınız (müzik, efekt, kare hızı) <strong>yalnızca cihazınızda</strong> saklanır. Bu bilgiler bize gönderilmez. Oyunu sildiğinizde bu bilgiler de silinir.</p>
+<h2>2. Bulutta saklanan oyun bilgileri</h2>
+<p>İlerlemenizin kaybolmaması ve başka bir cihazdan devam edebilmeniz için şu bilgiler hesabınıza bağlı olarak Firebase Firestore'da saklanır:</p>
+<ul>
+  <li>oyuncu adınız (oyunda kendiniz yazdığınız takma ad),</li>
+  <li>seviye, deneyim puanı, oyun içi para, maç ve galibiyet sayıları, en iyi derece,</li>
+  <li>sahip olduğunuz ve seçtiğiniz karakterler ve animasyonlar,</li>
+  <li>günlük ödül, görev ve hediye kodu durumları.</li>
+</ul>
+<p>Ayarlarınız (ses, kare hızı) yalnızca cihazınızda kalır.</p>
 
 <h2>3. Çevrimiçi maçlar</h2>
-<p>Çevrimiçi maçlar <strong>Photon Fusion</strong> (Exit Games GmbH) altyapısıyla oynanır. Maç sırasında oyunun çalışması için şu bilgiler Photon sunucuları üzerinden diğer oyunculara iletilir: oyuncu adınız, seçtiğiniz karakter, oyun içindeki hareketleriniz ve skorunuz. Bağlantı kurulabilmesi için IP adresiniz Photon tarafından teknik olarak işlenir; biz bu bilgiyi saklamayız. Photon'un gizlilik politikası: <a href="https://www.photonengine.com/privacy">photonengine.com/privacy</a></p>
-<p>Botlarla oynanan antrenman maçları internet bağlantısı gerektirmez ve hiçbir bilgi göndermez.</p>
+<p>Çevrimiçi maçlar <strong>Photon Fusion</strong> (Exit Games GmbH) altyapısıyla oynanır. Maç sırasında oyuncu adınız, karakteriniz, oyun içindeki hareketleriniz ve skorunuz Photon sunucuları üzerinden diğer oyunculara iletilir. Bağlantı için IP adresiniz ve bağlantı kimliğiniz Photon tarafından teknik olarak işlenir. Biz IP adresinizi saklamayız. Photon'un gizlilik politikası: <a href="https://www.photonengine.com/privacy">photonengine.com/privacy</a></p>
+<p>Oyunda sohbet (chat) yoktur.</p>
 
-<h2>4. Reklamlar</h2>
-<p>Oyunda <strong>reklam yoktur</strong>. Reklam ağlarıyla (örneğin Google AdMob) çalışılmaz ve cihazınızın reklam kimliği kullanılmaz. İleride reklam eklenirse bu politika önceden güncellenir.</p>
+<h2>4. Analiz, hata raporları ve bildirimler</h2>
+<p>Oyunu iyileştirmek için Google Firebase hizmetleri kullanılır:</p>
+<ul>
+  <li><strong>Firebase Analytics:</strong> Oyunun nasıl kullanıldığı (oturum süresi, oynanan maçlar, seviye gibi oyun içi olaylar) ve uygulama örneği kimliği.</li>
+  <li><strong>Firebase Crashlytics:</strong> Oyun çökerse cihaz modeli, Android sürümü ve hata kaydı.</li>
+  <li><strong>Firebase Remote Config:</strong> Oyun ayarlarının uzaktan güncellenmesi.</li>
+  <li><strong>Firebase Cloud Messaging:</strong> İzin verirseniz oyunla ilgili bildirimler. Bunun için cihazınıza bir bildirim jetonu verilir.</li>
+</ul>
+<p>Bu bilgiler sizi kişisel olarak tanımak için kullanılmaz ve satılmaz. Google'ın gizlilik politikası: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></p>
 
-<h2>5. Satın alma</h2>
-<p>Oyunda gerçek parayla satın alma yoktur. Oyun içi para yalnızca oynayarak kazanılır.</p>
+<h2>5. Reklamlar ve satın alma</h2>
+<p>Oyunda <strong>reklam yoktur</strong>. Cihazınızın reklam kimliği kullanılmaz. Gerçek parayla satın alma yoktur; oyun içi para yalnızca oynayarak kazanılır. İleride reklam eklenirse bu politika önceden güncellenir.</p>
 
-<h2>6. Çocuklar</h2>
-<p>Oyun 13 yaş ve üzeri oyuncular için tasarlanmıştır. 13 yaşından küçük çocuklardan bilerek kişisel bilgi toplanmaz.</p>
+<h2>6. Bilgilerin saklanma süresi ve silinmesi</h2>
+<p>Hesap ve oyun bilgileriniz hesabınızı silene kadar saklanır. Hesabınızı iki yolla silebilirsiniz:</p>
+<ul>
+  <li><strong>Oyunun içinden:</strong> Ayarlar &gt; Hesap &gt; Hesabı Sil. Hesabınız ve buluttaki oyun bilgileriniz hemen silinir.</li>
+  <li><strong>Oyuna giremiyorsanız:</strong> <a href="hesap-silme.html">Hesap silme sayfası</a>ndaki adımları izleyin.</li>
+</ul>
+<p>Analiz ve hata kayıtları kimlik içermez ve Google'ın belirlediği sınırlı süre sonunda otomatik silinir.</p>
 
-<h2>7. Haklarınız (KVKK)</h2>
-<p>6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamındaki haklarınızla ilgili sorularınız için aşağıdaki adresten bize ulaşabilirsiniz. Cihazınızdaki tüm oyun bilgilerini oyunu silerek kaldırabilirsiniz.</p>
+<h2>7. Çocuklar</h2>
+<p>Oyun 13 yaş ve üzeri oyuncular için tasarlanmıştır. 13 yaşından küçük çocuklardan bilerek bilgi toplanmaz.</p>
 
-<h2>8. Değişiklikler ve iletişim</h2>
+<h2>8. Haklarınız (KVKK)</h2>
+<p>6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında bilgilerinize erişme, düzeltilmesini veya silinmesini isteme hakkınız vardır. Bunun için aşağıdaki adrese yazabilirsiniz. Bilgileriniz Google ve Photon sunucularında, Türkiye dışında işlenebilir.</p>
+
+<h2>9. Değişiklikler ve iletişim</h2>
 <p>Bu politika değişirse güncel hali bu sayfada yayınlanır. Sorularınız için: <strong><a href="mailto:emirkls44@gmail.com">emirkls44@gmail.com</a></strong></p>
 
 <hr>
 
 <h1>New Battle – Privacy Policy</h1>
-<p class="tarih">Effective date: October 22, 2026</p>
-<p><strong>New Battle</strong> (developer: emirkls, package <code>com.emirkls.newbattle</code>) does not require an account and does not collect personal information such as name, e-mail, phone number, location, contacts or photos.</p>
-<p><strong>Stored on your device only:</strong> your in-game nickname, level, in-game coins, selected character and settings. This data is not sent to us and is removed when you uninstall the game.</p>
-<p><strong>Online matches</strong> use Photon Fusion (Exit Games GmbH). During a match your nickname, character, in-game movement and score are shared with other players through Photon servers; your IP address is technically processed by Photon to connect you. We do not store it. Photon privacy policy: <a href="https://www.photonengine.com/privacy">photonengine.com/privacy</a>. Offline bot matches send no data.</p>
-<p><strong>No ads:</strong> the game contains no advertising, uses no ad networks (such as Google AdMob) and does not access your advertising ID. If ads are added in the future, this policy will be updated first.</p>
-<p><strong>No real-money purchases.</strong> The game is intended for players aged 13 and over and does not knowingly collect data from children under 13.</p>
-<p>Contact: <strong><a href="mailto:emirkls44@gmail.com">emirkls44@gmail.com</a></strong></p>
+<p class="tarih">Effective date: December 5, 2026</p>
+<p><strong>New Battle</strong> (developer: emirkls, package <code>com.emirkls.newbattle</code>).</p>
+<p><strong>Account:</strong> you play as a guest (anonymous account) or with a username and password. You can optionally link Google Play Games. Accounts are managed by Google Firebase Authentication; we never see your password.</p>
+<p><strong>Cloud save:</strong> your nickname, level, XP, coins, match statistics, owned and selected characters, daily rewards, challenges and redeemed gift codes are stored in Google Firebase Firestore, linked to your account, so you can keep your progress.</p>
+<p><strong>Online matches</strong> use Photon Fusion (Exit Games GmbH). Your nickname, character, in-game movement and score are shared with other players; your IP address and connection ID are processed by Photon to connect you. We do not store your IP address. There is no chat.</p>
+<p><strong>Analytics and crash reports:</strong> Firebase Analytics (in-game events, app instance ID), Crashlytics (device model, OS version, crash logs), Remote Config and Cloud Messaging (notification token, only if you allow notifications). This data is not sold and not used to identify you.</p>
+<p><strong>No ads, no advertising ID, no real-money purchases.</strong></p>
+<p><strong>Retention and deletion:</strong> account data is kept until you delete your account. Delete it in the game (Settings &gt; Account &gt; Delete Account) or follow the steps on the <a href="hesap-silme.html">account deletion page</a>.</p>
+<p>The game is intended for players aged 13 and over. Contact: <strong><a href="mailto:emirkls44@gmail.com">emirkls44@gmail.com</a></strong></p>
 </body>
 </html>
